@@ -3,5 +3,6 @@
 - [ ] Create InternetConnectionStateEvent
 - [ ] Sending NetworkStateChangedEvent to bus
 - [ ] Sending InternetConnectionStateEvent to bus
-- [ ] Adding possibility to subscribe for the events
+- [ ] Adding possibility to subscribe for the events anywhere in the project
+- [ ] Create library project and sample application project using library
 - [ ] Write Unit Tests (Consider Robolectric)
