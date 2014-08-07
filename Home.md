@@ -1,6 +1,6 @@
 Welcome to the InternetConnectionStateListener wiki!
 
-## Backlog aka To Do list:
+## Backlog
 - [ ] Add event bus
 - [ ] Create NetworkStateChangedEvent
 - [ ] Create InternetConnectionStateEvent
