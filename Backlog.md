@@ -3,6 +3,7 @@
 - [ ] Create InternetConnectionStateEvent
 - [ ] Sending NetworkStateChangedEvent to bus
 - [ ] Sending InternetConnectionStateEvent to bus
+- [ ] Consider creating one event instead of two and call it: ConnectivityStateChangedEvent
 - [ ] Adding possibility to subscribe for the events anywhere in the project
 - [ ] Create library project and sample application project using library
 - [ ] Write Unit Tests (Consider Robolectric)
