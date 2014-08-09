@@ -5,4 +5,4 @@
 ### Done
 - [x] Add event bus
 - [x] Create ConnectivityStatusChangedEvent
-- [x] Adding possibility to subscribe for the events anywhere in the project
+- [x] Adding possibility to subscribe for the event anywhere in the project
