@@ -5,6 +5,7 @@
 - [ ] Write Unit Tests (Consider Robolectric or built-in Android SDK default Test Cases)
 - [ ] Do research about publishing libraries in Maven Central repository
 - [ ] Update documentation
+- [ ] Create several example projects instead of one big example
 
 ### Done
 - [x] Add event bus
