@@ -1,4 +1,7 @@
 ### To do
+- [ ] create BaseApplication class
+- [ ] move InternetConnectionStateListener instance to BaseApplication class
+- [ ] if moving InternetConnectionStateListener instance to BaseApplication class won't fix RoomLocator activity example, try turning off and turning on WiFi connection in background service
 - [ ] Write Unit Tests (Consider Robolectric or built-in Android SDK default Test Cases)
 - [ ] Do research about publishing libraries in Maven Central repository
 - [ ] Update documentation
