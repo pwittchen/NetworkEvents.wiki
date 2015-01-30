@@ -1,8 +1,5 @@
-### To do
-- [ ] Write Unit Tests (Consider Robolectric or built-in Android SDK default Test Cases)
-- [ ] Do research about publishing libraries in Maven Central repository
-
 ### Done
+- [x] Do research about publishing libraries in Maven Central repository
 - [x] create provider of NetworkEvents class
 - [x] Update documentation
 - [x] create BaseApplication class
