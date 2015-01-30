@@ -1,1 +1,1 @@
-Welcome to the InternetConnectionStateListener wiki!
+Welcome to the NetworkEvents wiki!
